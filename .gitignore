@@ -1,0 +1,42 @@
+# Local AI handoff notes (untracked)
+progress.md
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# Local databases (SQLite and sidecars — any path in the repo)
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite-journal
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Data directory contents (path may be custom name; keep folder placeholder)
+/data/*
+!/data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+**/.venv/
+venv/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+*.log
+npm-debug.log*
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
