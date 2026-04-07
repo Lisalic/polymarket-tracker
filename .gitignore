@@ -28,11 +28,10 @@ __pycache__/
 **/.venv/
 venv/
 
-# Node / Next.js
-frontend/node_modules/
-frontend/.next/
-frontend/out/
-frontend/.turbo/
+# Node
+node_modules/
+
+# Logs
 *.log
 npm-debug.log*
 
